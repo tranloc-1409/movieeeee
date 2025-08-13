@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Movie Discovery App</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Movie Discovery</h1>
+    <div class="controls">
+      <label class="toggle">
+        <input id="themeToggle" type="checkbox" />
+        <span class="slider"></span>
+      </label>
+    </div>
+  </header>
+
+  <div class="app-grid">
+    <aside class="sidebar">
+      <div class="search-group">
+        <label for="search">Tìm phim</label>
+        <input id="search" type="text" placeholder="Nhập tên phim..." />
+      </div>
+
+      <div class="filters">
+        <h3>Thể loại</h3>
+        <div id="genreList" class="genre-list">
+          <!-- checkbox list injected by JS -->
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <div id="moviesGrid" class="movies-grid">
+        <!-- movie cards injected by JS -->
+      </div>
+    </main>
+  </div>
+
+  <!-- Modal -->
+  <div id="movieModal" class="modal hidden" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-content" role="dialog" aria-modal="true">
+      <button id="modalClose" class="modal-close" aria-label="Close">&times;</button>
+      <div class="modal-body" id="modalBody">
+        <!-- injected -->
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
